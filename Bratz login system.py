@@ -1,3 +1,4 @@
+# portfolio demo - no real passwords or usernames where used 
 # Bratz login system program in Python
 class Bratz:
   def __init__(self, username, password):
